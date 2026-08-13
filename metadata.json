@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Remix: Final Smart Campus Management System",
+  "description": "An AI-powered smart campus management platform with role-based dashboards for admins, faculty, and students, featuring active attendance tracking, a virtual AI helper, event registers, and simulated notification pipelines.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
